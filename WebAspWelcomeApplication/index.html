@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="content-type" content="text/html" charset="utf-8" />
+    <title>Example Page</title>
+</head>
+<body>
+    <h1>Example Main Page</h1>
+    <h2>User form</h2>
+
+    <form action="userinfo" method="post">
+        <p>Name: <input name="name" type="text" /></p>
+        <p>Age: <input name="age" type="number" /></p>
+
+        <p>
+            Languages:
+            <select multiple name="langs">
+                <option>Cpp</option>
+                <option>Cs</option>
+                <option>Java</option>
+                <option>Php</option>
+            </select>
+        </p>
+
+        <p>Married: <input type="checkbox" name="married"></p>
+
+        <input type="submit" value="Send Info" />
+    </form>
+</body>
+</html>
